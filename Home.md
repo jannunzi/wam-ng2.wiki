@@ -2,4 +2,4 @@
 
 * [Custom Routing Module](https://github.com/parthahluwalia/wam-ng2/wiki/Custom-Routing-Module)
 * **Components**:
-** Login Component
+  * Login Component
