@@ -58,7 +58,7 @@ import { LoginComponent } from './login/login.component';
 export class AppModule { }
 ```
 
-Customize the **theme** of your app quickly using **Sass**. Create a file say `wam-theme.scss` at the top-level of your source folder i.e. `src` in this case, and add these lines for eg. to change the **color theme** of your app:
+Customize the **theme** of your app quickly using **Sass**. Create a file, say `wam-theme.scss` at the top-level of your source folder i.e. `src` in this case, and add these lines for eg. to change the **color theme** of your app:
 ```css
 /* This must be included to use the included variables and the color function */
 @import "../node_modules/materialize-css/sass/components/color";
